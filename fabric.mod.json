@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "doenermod",
+  "version": "${version}",
+  "name": "Döner Mod",
+  "description": "Neues Essen wie Döner, Dürüm, Pommes, Falafel und Baklava – mit besonderen Effekten!",
+  "authors": ["Du"],
+  "license": "MIT",
+  "icon": "assets/doenermod/icon.png",
+  "environment": "*",
+  "entrypoints": { "main": ["de.doenermod.DoenerMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

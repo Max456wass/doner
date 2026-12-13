@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:sugar",
+    "minecraft:sugar",
+    "minecraft:green_dye"
+  ],
+  "result": {
+    "id": "doenermod:sprite",
+    "count": 1
+  }
+}

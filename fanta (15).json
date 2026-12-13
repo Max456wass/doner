@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:sugar",
+    "minecraft:sugar",
+    "minecraft:orange_dye"
+  ],
+  "result": {
+    "id": "doenermod:fanta",
+    "count": 1
+  }
+}

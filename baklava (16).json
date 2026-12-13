@@ -1,0 +1,3 @@
+{ "type": "minecraft:crafting_shapeless", "category": "misc",
+  "ingredients": ["minecraft:wheat","minecraft:honey_bottle","minecraft:sugar"],
+  "result": { "id": "doenermod:baklava", "count": 2 } }

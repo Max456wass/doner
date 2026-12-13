@@ -1,0 +1,3 @@
+{ "type": "minecraft:crafting_shapeless", "category": "misc",
+  "ingredients": ["minecraft:bread","minecraft:cooked_mutton","minecraft:carrot"],
+  "result": { "id": "doenermod:dueruem", "count": 1 } }
